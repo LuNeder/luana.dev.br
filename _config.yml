@@ -1,3 +1,16 @@
+title: "Luana Neder"
+description: "Brazilian computational physics college student"
+
 remote_theme: pages-themes/cayman
 plugins:
 - jekyll-remote-theme # add this line to the plugins list if you already have one
+
+collections: 
+  posts:
+    output: true
+    permalink: /:year/:month/:day/:title:output_ext
+    name: Blog
+  wiki:
+    output: true
+    permalink: /pages/:title:output_ext
+    name: Pages
