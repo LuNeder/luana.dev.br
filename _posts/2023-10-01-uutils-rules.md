@@ -5,6 +5,11 @@ author: Luana Neder
 layout: post
 ---
 
+> **Update (2026-12-05):**
+> It has come to my attention that uutils now engages in "vibecoding". I do not support this kind of 'technology' and view them, for various reasons that do not fit the purpose of this specific post, as deeply unethical. 
+> Therefore I can no longer call myself interested in uutils, and have started to look into the idea of porting the Chimera Linux BSDutils to NixOS (the distro I use these days). Stay tuned, maybe I do something like that eventually but no promises.
+> For preservation purposes, the original post remains below.
+
 I've spent my Saturday completely replacing the coreutils on my openSUSE Tumbleweed Linux system. After just a few hours, I can say that I've successfully replaced GNU coreutils with [uutils](https://uutils.github.io/) and everything went surprisingly smoothly!
 
 Everything worked smoothly after I installed uutils and removed coreutils. I mean it: NVIDIA drivers, audio, Bluetooth, Compiz, Steam, and all the programs I use worked out of the box. Most of this success can be attributed to uutils' goal of achieving full parity with the GNU coreutils.
