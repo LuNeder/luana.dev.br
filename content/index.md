@@ -2,6 +2,9 @@
 title: Luana Neder
 layout: home
 description: Brazilian computational physics college student
+save_as: index.html
+category: Home
+date: 2026
 ---
 
 Hiiii!
