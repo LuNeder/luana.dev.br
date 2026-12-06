@@ -2,7 +2,7 @@
   description = "My website.";
 
   inputs = {
-    nixpkgs.url = "github:nixos/nixpkgs/nixos-22.11";
+    nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
   };
 
   outputs = { self, nixpkgs, ... }: let
@@ -15,8 +15,9 @@
           pkgs = nixpkgs.legacyPackages.${system};
         in
         pkgs.mkShell {
-          packages = with pkgs; [
-            git
+          packages = [
+            pkgs.git
+            pkgs.zsh
             (pkgs.ruby.withPackages (ps: with ps; [
               jekyll
               jekyll-remote-theme
