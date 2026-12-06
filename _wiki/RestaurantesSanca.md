@@ -95,8 +95,8 @@ restaurantes:
   - name: "Farah Culinária Árabe"
     link: "https://www.mobfood.com.br/farah"
     like: true
-    works: false
-    comment: "Estava como fechado no link num dia que estava aberto no iFood. Também estão no 99food. Reservas no site deles: [farahculinaria.com.br](https://farahculinaria.com.br/)"
+    works: untested
+    comment: "No dia que eu ia testar estava como fechado no link e aberto no iFood, mas parece que voltaram a abrir no site agora. Ainda não testei. Também estão no 99food. No site tem opções extras que não estão nos apps. Reservas presenciais no site deles: [farahculinaria.com.br](https://farahculinaria.com.br/)"
   - name: "Restaurante São Carlos"
     link: "https://restaurantesaocarlos.com.br/"
     like: true
@@ -140,6 +140,30 @@ restaurantes:
     link: "https://zhai-honn-vegano-vegetarian.goomer.app/menu"
     like: false
     works: untested
+  - name: "Pão de Açúcar"
+    link: "https://www.paodeacucar.com/"
+    like: true
+    works: true
+    pix: true
+    cardonline: true
+    maquininha: false
+    comment: "Supermercado, não restaurante, mas ta valendo"
+  - name: "Farmácia Pague Menos"
+    link: "https://www.paguemenos.com.br/"
+    like: true
+    works: true
+    pix: true
+    cardonline: true
+    maquininha: false
+    comment: "Farmácia, não restaurante, mas ta valendo. Cartão online funcionou para mim várias vezes, mas na última vez que testei não."
+  - name: "Pizzaria Pizza Já!"
+    link: "https://pizzariapizzaja.onpedido.com.br/app/"
+    like: false
+    works: true
+    pix: true
+    cardonline: false
+    maquininha: true
+    comment: "Mais barato que em outras plataformas. A pessoa que testou disse que funciona certinho."
 ---
 
 > **Índice:**
@@ -148,7 +172,8 @@ restaurantes:
 
 ## Introdução
 
-Tendo em vista incentivar restaurantes a criarem websites próprios, e ajudar na visibilidade dos que já têm, essa lista visa mostrar apenas restaurantes em São Carlos que entregam por sites próprios, ou outras plataformas de entrega sem download e (supostamente) mais independentes que os apps famosos. Caso você queira apenas escapar de um app de entregas específico (como, por exemplo, o iFood) por algum motivo, lembre-se de conferir também outros apps conhecidos (como 99food e aiqfome). Muitos restaurantes infelizmente ainda não possuem sites próprios, mas pelo menos estão em mais de um app famoso.
+Tendo em vista incentivar restaurantes a criarem websites próprios, e ajudar na visibilidade dos que já têm, essa lista visa mostrar apenas restaurantes em São Carlos que entregam por sites próprios, ou outras plataformas de entrega sem download e (supostamente) mais independentes que os apps famosos.
+Caso você queira apenas escapar de um app de entregas específico (como, por exemplo, o iFood) por algum motivo, lembre-se de conferir também outros apps conhecidos (como 99food e aiqfome). Muitos restaurantes infelizmente ainda não possuem sites próprios, mas pelo menos estão em mais de um app famoso.
 
 Alguns dos restaurantes na lista usam softwares, incluindo o saipos e o anota ai, que parecem exigir um número de WhatsApp. Não sei o que acontece se você não tiver WhatsApp e botar seu número de telefone ali.
 
