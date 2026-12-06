@@ -203,7 +203,15 @@ Finalmente, a lista!
 {% endfor %}
 
 ## Outros Restaurantes
-{% assign unknown = page.restaurantes | where: "like", "false" | sort: "name" %}
+
+### Testados por alguém
+{% assign unknown = page.restaurantes | where: "like", "false" | where: "works", "true" | sort: "name" %}
+{% for restaurant in unknown %}
+{% include restaurant.md %}
+{% endfor %}
+
+### Não Testados
+{% assign unknown = page.restaurantes | where: "like", "false" | where: "works", "untested" | sort: "name" %}
 {% for restaurant in unknown %}
 {% include restaurant.md %}
 {% endfor %}
